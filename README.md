@@ -1,3 +1,5 @@
+Fork by Philipp Schardt, adapting OpenReply as an open fan-messaging tool for independent artists.
+
 <div align="center">
 
 # OpenReply
